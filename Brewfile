@@ -1,5 +1,6 @@
 # TAPS (Homebrew sources / repositories)
 tap "buo/cask-upgrade"
+tap "gromgit/brewtils"
 
 ###############################################################################
 # BREW FORMULAS
@@ -8,6 +9,7 @@ tap "buo/cask-upgrade"
 # 1) General CLI utilities (https://remysharp.com/2018/08/23/cli-improved)
 
 brew "bat"               # Improved 'cat' with syntax highlighting (https://github.com/sharkdp/bat)
+brew "btop"              # Resource monitor with interactive TUI (https://github.com/aristocratos/btop)
 brew "diff-so-fancy"     # Better 'diff' output (https://github.com/so-fancy/diff-so-fancy)
 brew "eza"               # Modern replacement for 'ls' (https://github.com/eza-community/eza)
 brew "fd"                # Simple, fast and user-friendly alternative to 'find' (https://github.com/sharkdp/fd/)
@@ -17,6 +19,7 @@ brew "htop"              # Interactive process viewer
 brew "httpie"            # User-friendly HTTP CLI client
 brew "jq"                # JSON processor
 brew "mackup"            # Backup/restore configs in the cloud
+brew "mactop"            # Apple Silicon monitor for terminal (https://github.com/context-labs/mactop)
 brew "mas"               # Mac App Store command line interface
 brew "midnight-commander"# Terminal-based file manager
 brew "ncdu"              # Disk usage analyzer in the terminal (https://dev.yorhel.nl/ncdu)
@@ -26,6 +29,7 @@ brew "rename"            # Perl-powered file rename utility
 brew "speedtest-cli"     # Command line interface for speedtest.net
 brew "ssh-copy-id"       # Install SSH keys on a server
 brew "tldr"              # Simplified and community-driven man pages (https://tldr.sh/)
+brew "taproom"           # Interactive TUI for managing Homebrew taps (https://github.com/gromgit/homebrew-brewtils)
 brew "tree"              # Display directories as trees (recursive listing)
 # brew "vim", args: { force: true, overwrite: true }  # Command-line text editor
 brew "wget"              # Network downloader

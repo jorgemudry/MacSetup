@@ -99,7 +99,7 @@ function install_brew_bundle {
         execute_command "Removing stale locks" "find ${brew_prefix}/Library/Locks -type f -delete" true
     fi
 
-    execute_command "Installing Brewfile packages" "brew bundle install --file '$brewfile_path' --force --cleanup" true
+    execute_command "Installing Brewfile packages" "brew bundle install --file '$brewfile_path'" true
 }
 
 function setup_iterm {

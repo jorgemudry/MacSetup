@@ -14,6 +14,7 @@ brew "diff-so-fancy"     # Better 'diff' output (https://github.com/so-fancy/dif
 brew "eza"               # Modern replacement for 'ls' (https://github.com/eza-community/eza)
 brew "fd"                # Simple, fast and user-friendly alternative to 'find' (https://github.com/sharkdp/fd/)
 brew "fzf"               # Fuzzy finder for the command line (https://github.com/junegunn/fzf)
+brew "gh"                # GitHub command line tool (https://cli.github.com)
 brew "git"               # Distributed version control
 brew "htop"              # Interactive process viewer
 brew "httpie"            # User-friendly HTTP CLI client
@@ -28,7 +29,7 @@ brew "pv"                # Monitor the progress of data through a pipe
 brew "rename"            # Perl-powered file rename utility
 brew "speedtest-cli"     # Command line interface for speedtest.net
 brew "ssh-copy-id"       # Install SSH keys on a server
-brew "tldr"              # Simplified and community-driven man pages (https://tldr.sh/)
+brew "tlrc"              # Official tldr client: simplified, community-driven man pages (https://tldr.sh/)
 brew "taproom"           # Interactive TUI for managing Homebrew taps (https://github.com/gromgit/homebrew-brewtils)
 brew "tree"              # Display directories as trees (recursive listing)
 # brew "vim", args: { force: true, overwrite: true }  # Command-line text editor
@@ -81,7 +82,6 @@ brew "glib"              # Core app building blocks (GTK, GNOME, etc.)
 brew "libvpx"            # VP8/VP9 video codec library
 brew "libzip"            # Library for reading/creating ZIP archives
 brew "tesseract"         # OCR engine
-brew "webkit2png"        # Convert web pages to PNG images
 brew "yt-dlp"            # YouTube downloader (community maintained fork)
 
 # 6) Miscellaneous
@@ -113,11 +113,11 @@ cask "notion"               # Note-taking & collaboration
 cask "rectangle"            # Window management
 cask "suspicious-package"   # Inspect .pkg installers
 cask "shottr"               # Screenshot measurement and annotation tool
+cask "typora"               # Minimal Markdown editor and reader
 
 # Quick Look Plugins
 cask "provisionql"       # QuickLook for .mobileprovision files
-cask "qlcolorcode"       # QuickLook syntax highlighting
-cask "qlvideo"           # QuickLook plugin for video thumbnails
+cask "quicklook-video"   # QuickLook plugin for video thumbnails
 
 # 4) Development / DevOps
 # cask "dynobase"                       # GUI for DynamoDB
